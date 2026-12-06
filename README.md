@@ -1,4 +1,3 @@
-Готовый текст для Reddit. Названия кнопок оставил рядом на русском, чтобы люди могли найти их в текущей версии скрипта.
 
 # CapsLayer 3.2 — a Caps Lock command palette and macro builder for Windows
 
